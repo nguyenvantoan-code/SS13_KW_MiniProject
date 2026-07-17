@@ -1,0 +1,159 @@
+Prompt 1
+Bạn là Senior Business Analyst và IT Consultant có hơn 15 năm kinh nghiệm thiết kế hệ thống Hospital Management.
+
+Hãy phân tích nghiệp vụ cho hệ thống Smart Hospital.
+
+Yêu cầu:
+
+- Xác định mục tiêu hệ thống
+- Actors
+- Các Module chính
+
+Hệ thống phải có tối thiểu:
+
+- 3 Actors
+- 3 Modules
+
+Trình bày bằng Markdown.
+Prompt 2
+Tiếp tục.
+
+Dựa trên hệ thống Smart Hospital ở trên.
+
+Hãy phân tích Business Flow.
+
+Bao gồm:
+
+- Luồng đăng ký khám
+- Luồng khám bệnh
+- Luồng thanh toán
+
+Trình bày từng bước.
+
+Đánh số rõ ràng.
+Prompt 3
+Tiếp tục.
+
+Sinh User Story theo chuẩn Agile.
+
+Format:
+
+As a...
+I want...
+So that...
+
+Viết cho:
+
+Patient
+
+Doctor
+
+Receptionist
+
+Cashier
+
+Administrator
+Prompt 4
+Tiếp tục.
+
+Sinh Use Case Specification.
+
+Bao gồm:
+
+Use Case Name
+
+Actor
+
+Precondition
+
+Main Flow
+
+Alternative Flow
+
+Exception
+
+Post Condition
+
+Cho toàn bộ module.
+Prompt 5
+Tiếp tục.
+
+Hãy sinh tài liệu SRS theo chuẩn IEEE.
+
+Bao gồm:
+
+1 Introduction
+
+2 Overall Description
+
+3 Functional Requirements
+
+4 Non Functional Requirements
+
+5 Business Rules
+
+6 Assumptions
+Prompt 6
+Tiếp tục.
+
+Thiết kế Database.
+
+Sinh:
+
+Entity
+
+PK
+
+FK
+
+Relationship
+
+Sau đó sinh ERD bằng Mermaid.
+Prompt 7
+Tiếp tục.
+
+Sinh Use Case Diagram bằng Mermaid.
+
+Actors:
+
+Patient
+
+Doctor
+
+Receptionist
+
+Cashier
+
+Administrator
+
+Hệ thống gồm:
+
+Appointment
+
+Medical Record
+
+Billing
+
+Prescription
+
+Payment
+Prompt 8
+Tiếp tục.
+
+Đóng vai Software Architect.
+
+Review toàn bộ tài liệu SRS.
+
+Kiểm tra:
+
+- Thiếu chức năng nào
+
+- Thiếu Actor nào
+
+- Thiếu Business Rule nào
+
+- Thiếu Non Functional Requirement nào
+
+Nếu thiếu hãy cập nhật.
+
+Sau đó xuất bản SRS hoàn chỉnh.
